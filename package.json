@@ -26,10 +26,10 @@
     "bcryptjs": "^3.0.2",
     "cors": "^2.8.5",
     "dotenv": "^17.0.0",
-    "express": "^4.19.2",
+    "express": "^4.22.0",
     "joi": "^17.13.3",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.16.1"
+    "mongoose": "^8.22.1"
   },
   "devDependencies": {
     "nodemon": "^3.1.10"
